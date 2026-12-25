@@ -1,0 +1,17 @@
+PMO PROJECT PLAN
+
+Project Name: PMO Office
+Department: Project Management Office
+Project Status: In Progress
+
+PROJECT OBJECTIVES:
+1. Create a centralized GitHub repository.
+2. Maintain project inventory records.
+3. Track project planning activities.
+4. Enable collaboration between remote teams.
+
+PROJECT PHASES:
+Phase 1: GitHub Repository Creation
+Phase 2: Inventory Management
+Phase 3: Project Planning
+Phase 4: Project Monitoring
